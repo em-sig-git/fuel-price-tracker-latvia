@@ -3220,3 +3220,9 @@
 2026-12-29 17:32:58,083 [INFO] Updated 95E_Baltija_cenas_CircleK_nozarelv.csv. Newest record: 2026-12-23 00:00:00
 2026-12-29 17:32:59,155 [INFO] Updated DD_Baltija_cenas_CircleK_nozarelv.csv. Newest record: 2026-12-23 00:00:00
 2026-12-29 17:32:59,155 [INFO] Scrape session finished.
+2026-12-30 15:29:58,210 [INFO] Scrape session started.
+2026-12-30 15:29:59,541 [INFO] Updated 95E_LV_cenas_nozarelv.csv. Newest record: 2026-12-30 00:00:00
+2026-12-30 15:30:00,855 [INFO] Updated DD_LV_cenas_nozarelv.csv. Newest record: 2026-12-30 00:00:00
+2026-12-30 15:30:01,909 [INFO] Updated 95E_Baltija_cenas_CircleK_nozarelv.csv. Newest record: 2026-12-30 00:00:00
+2026-12-30 15:30:02,803 [INFO] Updated DD_Baltija_cenas_CircleK_nozarelv.csv. Newest record: 2026-12-30 00:00:00
+2026-12-30 15:30:02,803 [INFO] Scrape session finished.
